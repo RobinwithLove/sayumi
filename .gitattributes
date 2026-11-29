@@ -1,0 +1,7 @@
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+*.sh text eol=lf
+*.py text eol=lf
+*.cmd text eol=crlf
+model_assets/*/config.json text eol=lf
+model_assets/SHA256SUMS.txt text eol=lf
+workbench/dictionary/default.csv text eol=lf
